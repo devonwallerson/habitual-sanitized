@@ -1,0 +1,23 @@
+{
+  "events": [
+    { "id": "event_a", "name": "Event A", "category": "habit", "icon": "Sparkles", "visibility": "always" },
+    { "id": "event_b", "name": "Event B", "category": "health", "icon": "Sparkles", "visibility": "always" },
+    { "id": "event_c", "name": "Event C", "category": "social", "icon": "Users", "visibility": "always" },
+    { "id": "vice_a", "name": "Vice A", "category": "vice", "icon": "Flame", "drilldownType": "usage", "visibility": "vice_only" }
+  ],
+  "moods": [
+    { "id": "happy", "name": "Happy", "category": "happy" },
+    { "id": "neutral", "name": "Neutral", "category": "neutral" },
+    { "id": "stressed", "name": "Stressed", "category": "bad" }
+  ],
+  "symptoms": [
+    { "id": "nausea", "name": "Nausea", "icon": "Leaf", "drilldownType": "severity", "severityOptions": ["light", "moderate", "extreme", "throw_up"] },
+    { "id": "headache", "name": "Headache", "icon": "Brain" },
+    { "id": "muscle_soreness", "name": "Muscle soreness", "icon": "Dumbbell", "drilldownType": "severity", "severityOptions": ["low", "medium", "high"] }
+  ],
+  "thoughts": [
+    "Body",
+    "Family",
+    "Work"
+  ]
+}

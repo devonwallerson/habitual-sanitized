@@ -1,0 +1,58 @@
+{
+  "events": [
+    { "id": "upper_a", "name": "Upper Body Workout A", "category": "physical_activity", "icon": "Dumbbell", "drilldownType": "workout_quality", "visibility": "always" },
+    { "id": "lower_a", "name": "Lower Body Workout A", "category": "physical_activity", "icon": "Dumbbell", "drilldownType": "workout_quality", "visibility": "always" },
+    { "id": "upper_b", "name": "Upper Body Workout B", "category": "physical_activity", "icon": "Dumbbell", "drilldownType": "workout_quality", "visibility": "always" },
+    { "id": "lower_b", "name": "Lower Body Workout B", "category": "physical_activity", "icon": "Dumbbell", "drilldownType": "workout_quality", "visibility": "always" },
+    { "id": "swimming", "name": "Swimming", "category": "physical_activity", "icon": "Activity", "drilldownType": "swim", "visibility": "always" },
+    { "id": "basketball", "name": "Basketball", "category": "physical_activity", "icon": "Activity", "drilldownType": "workout_quality", "visibility": "always" },
+    { "id": "hiking", "name": "Hiking", "category": "physical_activity", "icon": "Mountain", "drilldownType": "intensity", "visibility": "always" },
+    { "id": "therapy", "name": "Therapy", "category": "health", "icon": "Sparkles", "visibility": "always" },
+    { "id": "sauna", "name": "Sauna", "category": "health", "icon": "Flame", "drilldownType": "sauna", "visibility": "always" },
+    { "id": "hot_tub", "name": "Hot tub", "category": "health", "icon": "Sparkles", "visibility": "always" },
+    { "id": "steam_room", "name": "Steam room", "category": "health", "icon": "Flame", "visibility": "always" },
+    { "id": "rest_day", "name": "Rest day", "category": "health", "icon": "Calendar", "visibility": "always" },
+    { "id": "social_gathering", "name": "Social gathering", "category": "social", "icon": "Users", "visibility": "always" },
+    { "id": "self_care", "name": "Self care", "category": "health", "icon": "Sparkles", "visibility": "always" },
+    { "id": "vacation", "name": "Vacation", "category": "health", "icon": "Calendar", "visibility": "always" },
+    { "id": "road_trip", "name": "Road trip", "category": "travel", "icon": "Route", "drilldownType": "road_trip", "visibility": "always" },
+    { "id": "flight", "name": "Flight", "category": "travel", "icon": "PlaneTakeoff", "drilldownType": "flight", "visibility": "always" },
+    { "id": "hotel", "name": "Hotel", "category": "travel", "icon": "Building2", "drilldownType": "lodging", "visibility": "always" },
+    { "id": "airbnb", "name": "Airbnb", "category": "travel", "icon": "Home", "drilldownType": "lodging", "visibility": "always" },
+    { "id": "running", "name": "Running", "category": "physical_activity", "icon": "Activity", "drilldownType": "duration", "visibility": "always" },
+    { "id": "walking", "name": "Walking", "category": "physical_activity", "icon": "Activity", "drilldownType": "distance", "visibility": "always" }
+  ],
+  "moods": [
+    { "id": "happy", "name": "Happy", "category": "happy" },
+    { "id": "content", "name": "Content", "category": "happy" },
+    { "id": "grateful", "name": "Grateful", "category": "happy" },
+    { "id": "calm", "name": "Calm", "category": "happy" },
+    { "id": "neutral", "name": "Neutral", "category": "neutral" },
+    { "id": "tired", "name": "Tired", "category": "neutral" },
+    { "id": "stressed", "name": "Stressed", "category": "bad" },
+    { "id": "anxious", "name": "Anxious", "category": "bad" },
+    { "id": "sad", "name": "Sad", "category": "bad" },
+    { "id": "irritable", "name": "Irritable", "category": "bad" }
+  ],
+  "symptoms": [
+    { "id": "nausea", "name": "Nausea", "icon": "Leaf", "drilldownType": "severity", "severityOptions": ["light", "moderate", "extreme", "throw_up"] },
+    { "id": "headache", "name": "Headache", "icon": "Brain" },
+    { "id": "bloating", "name": "Bloating", "icon": "Heart" },
+    { "id": "muscle_soreness", "name": "Muscle soreness", "icon": "Dumbbell", "drilldownType": "severity", "severityOptions": ["low", "medium", "high"] },
+    { "id": "fatigue", "name": "Fatigue", "icon": "Activity" },
+    { "id": "dizziness", "name": "Dizziness", "icon": "Eye" },
+    { "id": "body_aches", "name": "Body aches", "icon": "Hand" },
+    { "id": "congestion", "name": "Congestion", "icon": "Sparkles" },
+    { "id": "sore_throat", "name": "Sore throat", "icon": "Sparkles" }
+  ],
+  "thoughts": [
+    "Body",
+    "Family",
+    "Work",
+    "Health",
+    "Goals",
+    "Relationships",
+    "Personal Growth",
+    "Creativity"
+  ]
+}

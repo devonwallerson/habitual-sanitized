@@ -1,0 +1,51 @@
+{
+  "name": "life-hq",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20 <23"
+  },
+  "scripts": {
+    "dev": "node scripts/check-node-version.mjs && next dev",
+    "dev:clean": "rm -rf .next && next dev",
+    "cache:reset": "rm -rf .next",
+    "build": "node scripts/check-node-version.mjs && rm -rf .next && next build",
+    "start": "node scripts/check-node-version.mjs && next start",
+    "lint": "next lint",
+    "secrets:check": "node scripts/check-share-secrets.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/react-checkbox": "^1.1.1",
+    "@radix-ui/react-label": "^2.1.0",
+    "@radix-ui/react-select": "^2.1.2",
+    "@radix-ui/react-slot": "^1.1.0",
+    "@supabase/ssr": "^0.5.1",
+    "@supabase/supabase-js": "^2.47.10",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "fflate": "^0.8.2",
+    "lucide-react": "^0.427.0",
+    "next": "^14.2.5",
+    "next-themes": "^0.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-tsparticles": "^2.12.2",
+    "recharts": "^3.7.0",
+    "swr": "^2.3.8",
+    "tailwind-merge": "^2.5.2",
+    "tsparticles-engine": "^2.12.0",
+    "tsparticles-slim": "^2.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.5",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.20",
+    "baseline-browser-mapping": "^2.9.18",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.5",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.10",
+    "typescript": "^5.5.4"
+  }
+}
